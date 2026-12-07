@@ -1,0 +1,13 @@
+{
+  "name": "beekeeping-hive-journal",
+  "version": "1.0.0",
+  "description": "Ask about your hives, inspections, mite counts, treatments and honey harvests. Your own Beekeeping Hive Journal data, read-only; connect with a one-time code from the Beekeeping Hive Journal app. By Adelyons.",
+  "mcpServers": {
+    "combwise": {
+      "type": "http",
+      "url": "https://mcp.adelyons.com/combwise/mcp",
+      "timeout": 30000
+    }
+  },
+  "contextFileName": "GEMINI.md"
+}
