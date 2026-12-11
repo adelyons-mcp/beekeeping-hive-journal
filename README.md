@@ -16,7 +16,7 @@ gemini extensions install https://github.com/adelyons-mcp/beekeeping-hive-journa
 1. In the Beekeeping Hive Journal app, open **Backup & export → Connect an AI assistant** and tap Connect. You get an 8-character
    code that works once, for ten minutes.
 2. In Gemini CLI, run `/mcp auth combwise`. Your browser opens the authorize page; type the code.
-3. Ask in plain words. Tools: `list_hives`, `search_inspections`, `hive_trends`, `treatments_and_harvests`, `needs_attention`.
+3. Ask in plain words. Tools: `list_hives`, `search_inspections`, `hive_trends`, `treatments_and_harvests`, `needs_attention`, `add_inspection`.
 
 Disconnect any time from the same screen in the app. Some apps include this with their paid plan
 or Pro; the app's Connect screen says so.
